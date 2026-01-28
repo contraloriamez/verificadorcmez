@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Información del Funcionario - CGR</title>
+    <style>
+        :root {
+            --verde-cgr: #040b4b;
+            --negro-nav: #1a1a1a;
+            --gris-fondo: #f4f4f4;
+            --texto-label: #666;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff;
+            color: #333;
+        }
+
+        /* Encabezado con Escudo */
+        .header-top {
+            padding: 10px 5%;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .header-top img {
+            height: 60px;
+        }
+
+        /* Barra de Navegación */
+        .navbar {
+            background-color: var(--negro-nav);
+            color: white;
+            padding: 12px 5%;
+            display: flex;
+            justify-content: flex-end;
+            gap: 20px;
+            font-size: 14px;
+        }
+
+        /* Banner Verde */
+        .hero-banner {
+            background-color: var(--verde-cgr);
+            color: white;
+            padding: 40px 5%;
+            text-align: center;
+        }
+
+        .hero-banner h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* Contenedor de Información */
+        .main-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .photo-side {
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 220px;
+            height: 280px;
+            object-fit: cover;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+        .info-side {
+            flex: 2;
+            min-width: 300px;
+        }
+
+        .info-row {
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+        }
+
+        .label {
+            display: block;
+            font-weight: bold;
+            color: var(--texto-label);
+            font-size: 13px;
+            text-transform: uppercase;
+        }
+
+        .value {
+            font-size: 18px;
+            color: #222;
+        }
+
+        /* Sección Importante */
+        .important-section {
+            width: 100%;
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-left: 5px solid var(--verde-cgr);
+            margin-top: 20px;
+        }
+
+        .important-section h2 {
+            margin-top: 0;
+            color: #d9534f; /* Color rojizo para alertas */
+            font-size: 20px;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--negro-nav);
+            color: #888;
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 600px) {
+            .main-content { flex-direction: column; align-items: center; }
+            .info-side { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-top">
+        
+        <img src="2.png" alt="2">
+        <div style="margin-left: 50px; font-weight: bold;">CONTRALORÍA DEL MUNICIPIO EZEQUIEL ZAMORA DEL ESTADO MONAGAS</div>
+    </div>
+
+    <div class="navbar">
+        <span style="border-bottom: 2px solid var(--verde-cgr);">Información del Funcionario</span>
+    </div>
+
+    <div class="hero-banner">
+        <h1>Contraloría Del Municipio Ezequiel Zamora</h1>
+        <p>Órgano de Control Fiscal</p>
+    </div>
+
+    <div class="main-content">
+        <div class="photo-side">
+            <img src="1.png" alt="JUNIO VENALES" class="profile-img">
+        </div>
+
+        <div class="info-side">
+            <div class="info-row">
+                <span class="label">Cédula</span>
+                <span class="value">26.212.052</span>
+            </div>
+            <div class="info-row">
+                <span class="label">Nombre</span>
+                <span class="value">JUNIO JOSE VENALES LONGA</span>
+            </div>
+            <div class="info-row">
+                <span class="label">Cargo</span>
+                <span class="value">ABOGADO FISCAL I</span>
+            </div>
+            <div class="info-row">
+                <span class="label">Dirección</span>
+                <span class="value">CONTRALORÍA DEL MUNICIPIO EZEQUIEL ZAMORA</span>
+            </div>
+        </div>
+
+        <div class="important-section">
+            <h2>Importante</h2>
+            <p><strong>JUNIO JOSE VENALES LONGA</strong> forma parte de la institución <strong>Contraloría del Municipio Ezequiel Zamora del Estado Monagas</strong>.</p>
+            <p style="font-size: 14px; line-height: 1.6;">Se agradece a todas las autoridades militares, policiales y civiles brindar toda la colaboración al Funcionario portador de esta indentificación en el ejercicio de sus funciones.</p>
+            <p style="font-size: 14px; font-weight: bold;">Contacto de seguridad: 0292-3370264</p>
+            <p style="font-size: 14px; font-weight: bold;">Contacto de seguridad: 0412-1112343</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        © Copyright 2025 - Dirección General de Tecnología de Información
+    </div>
+
+</body>
+</html>
